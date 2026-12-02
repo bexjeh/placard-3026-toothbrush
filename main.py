@@ -12,10 +12,9 @@ import sys
 from pathlib import Path
 
 ENTRY = (
-    "Electric toothbrush, 2026: a vibrating wand with a replaceable head "
-    "that buzzed for exactly two minutes while its owner held it against "
-    "their teeth, because a small motor was trusted to do what a stick had "
-    "done for centuries."
+    "Sock, cotton, 2026: each drawer held eleven lone socks whose partners "
+    "had vanished inside the washing machine, yet their owners kept them "
+    "for years, certain the missing half would one day return."
 )
 
 MAX_CHARS = 280
